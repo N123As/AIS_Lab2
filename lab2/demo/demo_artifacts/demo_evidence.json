@@ -1,0 +1,69 @@
+{
+  "n_features": 7,
+  "parameters": 2625,
+  "linear_parameters": 8,
+  "weights": [
+    {
+      "feature": "MedInc",
+      "weight": 0.8281270861625671
+    },
+    {
+      "feature": "diag_coord",
+      "weight": -0.3032088279724121
+    },
+    {
+      "feature": "bedperroom",
+      "weight": 0.19684363901615143
+    },
+    {
+      "feature": "HouseAge",
+      "weight": 0.1387869417667389
+    },
+    {
+      "feature": "AveRooms",
+      "weight": 0.07336663454771042
+    },
+    {
+      "feature": "AveOccup",
+      "weight": -0.04377037286758423
+    },
+    {
+      "feature": "Population",
+      "weight": -0.0011278202291578054
+    }
+  ],
+  "loss_comparison": [
+    {
+      "loss": "MSE",
+      "val_MSE": 0.5307772475814767,
+      "val_MAE": 0.5345952536533022,
+      "val_R2": 0.5933790384448698
+    },
+    {
+      "loss": "MAE",
+      "val_MSE": 0.581020394702313,
+      "val_MAE": 0.532270265342369,
+      "val_R2": 0.5548884722291538
+    },
+    {
+      "loss": "Huber",
+      "val_MSE": 0.5889884598406542,
+      "val_MAE": 0.5458259029672105,
+      "val_R2": 0.5487842499343034
+    }
+  ],
+  "val_at_200": 0.37116172909736633,
+  "best_epoch_first200": 200,
+  "best_val_first200": 0.37116172909736633,
+  "best_epoch_extended400": 400,
+  "best_val_extended400": 0.343183308839798,
+  "train_at_200": 0.3469505310058594,
+  "linear_test": {
+    "MSE": 0.549695921768409,
+    "R2": 0.5990915315706435
+  },
+  "nn_test": {
+    "MSE": 0.36831774082620033,
+    "R2": 0.7313756651223553
+  }
+}
